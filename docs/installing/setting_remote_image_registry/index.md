@@ -17,5 +17,5 @@ export IMAGE_ON_EDGE_CLUSTER_REGISTRY=<remote-image-registry-host>/<repository-n
 
 ## What's next
 
-- [Installing the agent on Red Hat OpenShift Container Platform Kubernetes edge cluster](https://open-horizon.github.io/docs/anax/docs/installing_ocp_edge_cluster_agent/index.md)
-- [Installing the agent on K3s and MicroK8s edge clusters](https://open-horizon.github.io/docs/anax/docs/installing_k3s_microk8s_agent/index.md)
+- [Installing the agent on Red Hat OpenShift Container Platform Kubernetes edge cluster](https://open-horizon.github.io/docs/installing/anax/docs/installing_ocp_edge_cluster_agent.md)
+- [Installing the agent on K3s and MicroK8s edge clusters](https://open-horizon.github.io/docs/installing/anax/docs/installing_k3s_microk8s_agent.md)

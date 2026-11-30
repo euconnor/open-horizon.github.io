@@ -20,7 +20,7 @@ tar -zxvf agentInstallFiles-<edge-device-type>.tar.gz
 
 1. Use whichever following section that applies to your type of edge device.
 
-**Note**: If your Linux® is not one of the supported distributions and it supports containers, see [Container Agent Installation](https://open-horizon.github.io/docs/anax/docs/agent_container_manual_deploy/index.md) for instructions about how to use the containerized agent.
+**Note**: If your Linux® is not one of the supported distributions and it supports containers, see [Container Agent Installation](https://open-horizon.github.io/docs/installing/anax/docs/agent_container_manual_deploy.md) for instructions about how to use the containerized agent.
 
 ### Installing the agent on Linux® (ARM 32-bit, ARM 64-bit, ppc64le, or x86_64) edge devices or virtual machines
 

@@ -131,4 +131,4 @@ oc create configmap registry-config --from-file=$OCP_IMAGE_REGISTRY=ca.crt -n op
 
 ## What's next
 
-- [Installing the agent on Red Hat OpenShift Container Platform Kubernetes edge cluster](https://open-horizon.github.io/docs/anax/docs/installing_ocp_edge_cluster_agent/index.md)
+- [Installing the agent on Red Hat OpenShift Container Platform Kubernetes edge cluster](https://open-horizon.github.io/docs/installing/anax/docs/installing_ocp_edge_cluster_agent.md)

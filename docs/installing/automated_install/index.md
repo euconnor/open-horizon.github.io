@@ -2,7 +2,7 @@
 
 Note: These steps are the same for all edge device types (architectures).
 
-1. If you don't already have your authorization information, get it now. For details about how to get the authorization information, see [Authentication overview](https://open-horizon.github.io/docs/anax/docs/authentication_overview/index.md).
+1. If you don't already have your authorization information, get it now. For details about how to get the authorization information, see [Authentication overview](https://open-horizon.github.io/docs/installing/anax/docs/authentication_overview.md).
 1. Log in to your edge device and set the same environment variables that you obtained in step 1:
 
 ```
