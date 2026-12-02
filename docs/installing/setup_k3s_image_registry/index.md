@@ -142,4 +142,4 @@ apt-get -y install jq
 
 ## What's next
 
-- [Installing the agent on K3s and MicroK8s edge clusters](https://open-horizon.github.io/docs/installing/anax/docs/installing_k3s_microk8s_agent.md)
+- [Installing the agent on K3s and MicroK8s edge clusters](https://open-horizon.github.io/docs/anax/docs/installing_k3s_microk8s_agent/index.md)

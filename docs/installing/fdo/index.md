@@ -24,7 +24,7 @@ FDO requires that the agent files are stored in the Open Horizon Cloud Sync Serv
 
 Before you purchase FDO-enabled edge devices, you can test FDO support in Open Horizon with a VM that simulates an FDO-enabled device:
 
-1. If you don't already have your authorization information, get it now. For details about how to get the authorization information, see [Authentication overview](https://open-horizon.github.io/docs/installing/anax/docs/authentication_overview.md).
+1. If you don't already have your authorization information, get it now. For details about how to get the authorization information, see [Authentication overview](https://open-horizon.github.io/docs/anax/docs/authentication_overview/index.md).
 1. Contact your Open Horizon administrator to get the values of these environment variables. (You need them in the next step.)
 
 ```
@@ -46,7 +46,7 @@ If you have purchased FDO-enabled devices and want to incorporate them into your
 
 1. If you did not create FDO owner key pairs when trying out FDO in the previous section, perform these steps:
 
-1. If you don't already have your authorization information, get it now. For details about how to get the authorization information, see [Authentication overview](https://open-horizon.github.io/docs/installing/anax/docs/authentication_overview.md).
+1. If you don't already have your authorization information, get it now. For details about how to get the authorization information, see [Authentication overview](https://open-horizon.github.io/docs/anax/docs/authentication_overview/index.md).
 
 1. Contact your Open Horizon administrator to get the values of these environment variables. (You need them in the next step.)
 
